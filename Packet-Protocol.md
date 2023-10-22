@@ -19,7 +19,7 @@ The `token` parameter is the session token of the client, used to authenticate t
 <br><br>
 Clientbound (Server -> Client) packets do not have a `room` or `token` attached to them but still have a `type`.
 <br><br>
-Where necessary, examples of packets in this document will omit the `token` and `room` parameters for simplicity, but when you send them yourself you will need to ensure that you include them.
+Where possible, examples of packets in this document will omit the `token` and `room` parameters for simplicity, but when you send them yourself you will need to ensure that you include them.
 
 ## Serverbound Packets
 
