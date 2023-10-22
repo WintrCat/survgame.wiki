@@ -1,5 +1,3 @@
-# Survgame Packet Protocol
-
 This page is the documentation for the Survgame Packet Protocol which allows clients to connect to a WebSocket server to play on multiplayer rooms. It includes the list of each type of packet that is used by Survgame to communicate events in a room to its connected players.
 
 ## General Format
