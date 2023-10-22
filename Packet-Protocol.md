@@ -15,3 +15,18 @@ The `type` parameter is always in screaming snake case and is an ID that describ
 The `room` parameter is the room code of the room where the packet is being sent.
 <br><br>
 Clientbound (Server -> Client) packets do not have a `room` attached to them but still have a `type`.
+<br><br>
+Where necessary, descriptions of packets in this document will use `public` as an example room code.
+
+## Serverbound Packets
+
+### ChatMessagePacket
+Sends a message to the room chat.
+**Structure**
+```json
+{
+    "type": "CHAT_MESSAGE",
+    "room": "public",
+    "message": "hello world!"
+}
+```
