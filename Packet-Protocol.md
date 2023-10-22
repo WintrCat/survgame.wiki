@@ -35,5 +35,4 @@ Sends a message to the room chat.
     "message": "hello world!"
 }
 ```
-<br>
 This example sends the message `hello world!` to the room chat. All connected players will be able to see this message.
