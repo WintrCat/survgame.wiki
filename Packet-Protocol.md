@@ -74,6 +74,18 @@ Informs a client that another client has joined the room.
 ```
 This example informs a client that an account with the username `WintrCat` has joined the room they are currently connected to.
 
+### QuitPacket
+Informs a client that another client in their room has disconnected. Note that there is no serverbound packet for this, a disconnection from the room is detected automatically by the server upon the closure of a WebSocket connection.
+<br><br>
+**Structure**
+```json
+{
+    "type": "QUIT"
+    "username": "WintrCat"
+}
+```
+This example informs a client that an account with the username `WintrCat` has left the room they are currently connected to.
+
 ### ChatMessagePacket
 Informs a client that a message has been sent to the room chat.
 <br><br>
