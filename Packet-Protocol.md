@@ -37,6 +37,17 @@ Where possible, examples of packets in this document will omit the `token` and `
 
 ## Serverbound Packets
 
+### JoinPacket
+Adds a client to a given room. This packet must be sent before any other packets.
+<br><br>
+**Structure**
+```json
+{
+    "type": "JOIN"
+}
+```
+The username is fetched from the attached token at the server, so a `username` parameter is not required.
+
 ### ChatMessagePacket
 Sends a message to the room chat.
 <br><br>
@@ -51,6 +62,18 @@ This example sends the message `hello world!` to the room chat. All connected pl
 
 ## Clientbound Packets
 
+### JoinPacket
+Informs a client that another client has joined the room.
+<br><br>
+**Structure**
+```json
+{
+    "type": "JOIN",
+    "username": "WintrCat"
+}
+```
+This example informs a client that an account with the username `WintrCat` has joined the room they are currently connected to.
+
 ### ChatMessagePacket
 Informs a client that a message has been sent to the room chat.
 <br><br>
@@ -58,8 +81,8 @@ Informs a client that a message has been sent to the room chat.
 ```json
 {
     "type": "CHAT_MESSAGE",
-    "username": "SkibidiBob23",
+    "username": "WintrCat",
     "message": "hello world!"
 }
 ```
-This example informs a client that an account with the username `SkibidiBob23` has sent the message `hello world!` to the room chat. The client will update its chatbox with the new message.
+This example informs a client that an account with the username `WintrCat` has sent the message `hello world!` to the room chat. The client will update its chatbox with the new message.
