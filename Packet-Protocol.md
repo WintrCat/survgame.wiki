@@ -49,7 +49,7 @@ Adds a client to a given room. This packet must be sent before any other packets
 The username is fetched from the attached token at the server, so a `username` parameter is not required.
 
 ### ChatMessagePacket
-Sends a message to the room chat.
+Sends a message to the room chat. Note that at the server, `<` and `>` are automatically removed from the message to prevent XSS.
 <br><br>
 **Structure**
 ```json
