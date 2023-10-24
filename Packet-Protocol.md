@@ -23,8 +23,6 @@ Every serverbound (Client -> Server) packet must have at least these three param
     "token": "45856e6a-9450-4489-b3c7-03dd21f4b934"
 }
 ```
-*At the server, serverbound packets will be given a `username` parameter, as fetched from the token.*
-<br><br>
 The `type` parameter is always in screaming snake case and is an ID that describes the type of packet being sent.
 <br>
 The `room` parameter is the room code of the room where the packet is being sent.
