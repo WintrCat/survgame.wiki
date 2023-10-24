@@ -11,7 +11,7 @@ socket.addEventListener("open", () => {
     }));
 });
 ```
-Now that you are connected to the socket server, you need to send a `JoinPacket` in order to have your client join a particular room. The required parameters are 
+Now that you are connected to the socket server, you need to send a `JoinPacket` in order to have your client join a particular room. Its required parameters are [here](https://github.com/WintrCat/survgame/wiki/Packet-Protocol#joinpacket).
 
 ## General Format
 Packets on survgame are sent in JSON format and are stringified before being sent to the WebSocket server. Once they reach the server, they are parsed back into an object again to be interpreted. 
